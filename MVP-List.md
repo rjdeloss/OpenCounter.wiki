@@ -1,4 +1,4 @@
-#Minimal Viable Product Features
+# Minimal Viable Product Features
 ## 1. Hosting on Heroku (05/28/2019)
 ## 2. New account creation, login, and guest/demo login (05/29/2019 - 1 day)
 * Users can sign up, sign in, log out
