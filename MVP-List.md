@@ -20,7 +20,7 @@
 * Users can remove restaurants from their favorites
 
 ***
-#Bonus Features
+# Bonus Features
 ## 7. Discover/explore
 * Users can view discoverable picks base on their favorites
 ## 8. points for bookings and usage of site
