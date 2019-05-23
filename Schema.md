@@ -36,6 +36,7 @@
 * index on `city`, presence: true
 * index on `zip`, presence: true
 * index on `price_range`, presence: true
+* `cuisine_id` references `cuisines`
 
 ### reservations
 | column            | data type     | constraint                        |
