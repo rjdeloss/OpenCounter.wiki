@@ -1,81 +1,84 @@
 # OpenCounter Schema
 
 ### users
-| column | data type | constraint|
-| --- | --- | --- |
-| `id`	| integer |	not null, primary key |
-| `username`	| string 	| not null, indexed, unique | 
-| `email`	| string	| not null |
-| `fname`	| string	| not null |
-| `lname`	| string	| not null |
-| `password_digest`	| string	| not null |
-| `session_token` | string | not null, indexed, unique |
+| column            | data type     | constraint                |
+| ---               | ---           | ---                       |
+| `id`	            | integer       | not null, primary key     |
+| `username`        | string 	    | not null, indexed, unique | 
+| `email`	        | string	    | not null                  |
+| `fname`	        | string	    | not null                  |
+| `lname`	        | string	    | not null                  |
+| `password_digest`	| string	    | not null                  |
+| `session_token`   | string        | not null, indexed, unique |
 
 * index on `username`, unique: true
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
 ### restaurants
-| column | data type | constraint|
-| --- | --- | --- |
-| `id` 	| integer	| not null, primary key |
-| `name`	| string	| not null |
-| `address`	| string	| not null |
-| `city`	| string	| not null, indexed |
-| `zip`	| integer	| not null, indexed |
-| `phone_number`	| integer	| not null |
-| `price_range`	| integer	| not null, indexed |
-| `description`	| text	| not null |
-| `open_time`	| time	| not null |
-| `close_time`	| time	| not null |
-| `capacity`	| integer	| not null |
+| column            | data type     | constraint                        |
+| ---               | ---           | ---                               |
+| `id` 	            | integer	    | not null, primary key             |
+| `cuisine_id`      | interger      | not null                          |
+| `name`	        | string	    | not null                          |
+| `address`	        | string	    | not null                          |
+| `city`	        | string	    | not null, indexed                 |
+| `zip`	            | integer	    | not null, indexed                 |
+| `lat`             | integer       | not null                          |
+| `lon`             | integer       | not null                          |
+| `phone_number`	| integer	    | not null                          |
+| `price_range`	    | integer   	| not null, indexed                 |
+| `description`	    | text	        | not null                          |
+| `open_time`	    | time	        | not null                          |
+| `close_time`	    | time	        | not null                          |
+| `capacity`	    | integer	    | not null                          |
 
 * index on `city`, presence: true
 * index on `zip`, presence: true
 * index on `price_range`, presence: true
 
 ### reservations
-| column | data type | constraint|
-| --- | --- | --- |
-| `id`	| integer	| not null, primary key |
-| `user_id`	| integer	| not null, foreign key, indexed |
-| `restaurant_id`	| integer	| not null, foreign key, indexed |
-| `start_datetime`	| datetime	| not null |
-| `end_datetime`	| datetime	| not null |
-| `table_size`	| integer	| not null |
+| column            | data type     | constraint                        |
+| ---               | ---           | ---                               |
+| `id`	            | integer	    | not null, primary key             |
+| `user_id`	        | integer	    | not null, foreign key, indexed    |
+| `restaurant_id`	| integer	    | not null, foreign key, indexed    |
+| `start_datetime`	| datetime	    | not null                          |
+| `end_datetime`	| datetime	    | not null                          |
+| `table_size`	    | integer	    | not null                          |
 
 * index on `user_id` presence: true; references `users`
 * index on `restaurant_id` presence: true; references `restaurants`
 
 ### reviews
-| column | data type | constraint|
-| --- | --- | --- |
-| `id`	| integer	| not null, primary key |
-| `user_id`	| integer	| not null, foreign key, indexed |
-| `restaurant_id`	| integer	| not null, foreign key, indexed |
-| `overall_rating`	| integer	| not null |
-| `food_rating`	| integer	| not null |
-| `ambiance_rating`	| integer	| not null |
-| `value_rating`	| integer	| not null |
-| `body`	|text	 | not null |
+| column            | data type     | constraint                        |
+| ---               | ---           | ---                               |
+| `id`	            | integer	    | not null, primary key             |
+| `user_id`	        | integer	    | not null, foreign key, indexed    |
+| `restaurant_id`	| integer	    | not null, foreign key, indexed    |
+| `overall_rating`	| integer	    | not null                          |
+| `food_rating`	    | integer	    | not null                          |
+| `ambiance_rating`	| integer	    | not null                          |
+| `value_rating`	| integer	    | not null                          |
+| `body`	        |text	        | not null                          |
 
 * index on `user_id` presence: true; references `users`
 * index on `restaurant_id` presence: true; references `restaurants`
 
 ### favorites
-| column | Data Type | Constraint|
-| --- | --- | --- |
-|id	| integer	| not null, primary key |
-|user_id	| integer	| not null, foreign key, indexed |
-|restaurant_id	| integer	| not null, foreign key, indexed |
+| column            | data type     | constraint                        |
+| ---               | ---           | ---                               |
+|id	                | integer	    | not null, primary key             |
+|user_id	        | integer	    | not null, foreign key, indexed    |
+|restaurant_id	    | integer	    | not null, foreign key, indexed    |
 
 * index on `user_id`, presence: true; references `users`
 * index on `restaurant_id` presence: true; references `restaurants`
 
 ### cuisines
-| column | Data Type | Constraint|
-| --- | --- | --- |
-| `id` | integer | not null, primary key |
-| `cuisine` | string | not null, indexed |
+| column            | data type     | constraint                        |
+| ---               | ---           | ---                               |
+| `id`              | integer       | not null, primary key             |
+| `cuisine`         | string        | not null, indexed                 |
 
 * index on `cuisine`, unique: true
