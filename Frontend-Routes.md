@@ -26,7 +26,7 @@ The following routes, defined in App, will render in the main component
 
 * `/my/profile`
     -User's profile landing page
-    ** `/my/profile/reviews` (index of current user's reviews with edit/delete buttons)
+    * `/my/profile/reviews` (index of current user's reviews with edit/delete buttons)
     -index of current user's reviews with edit and delete buttons
-    ** `/my/profile/reservations` 
+    * `/my/profile/reservations` 
     -index of current user's reservations with delete button)
