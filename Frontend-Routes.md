@@ -12,7 +12,7 @@ The following routes, defined in App, will render in the main component
 
 * `/` 
     -LandingPage
-    ** `/restaurants` 
+    * `/restaurants` 
         -RestaurantIndex
 * `/login`
     -SessionForm
