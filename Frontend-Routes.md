@@ -21,7 +21,7 @@ The following routes, defined in App, will render in the main component
 
 * `/restaurants/:restaurantId`
     -Restaurant Profile
-    ** `/restaurants/:restaurantId/reviews`
+    * `/restaurants/:restaurantId/reviews`
     -reviews index component
 
 * `/my/profile`
