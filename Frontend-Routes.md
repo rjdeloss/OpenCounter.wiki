@@ -1,0 +1,32 @@
+# Frontend Routes
+
+Components are organized as follow: 
+
+Root
+    App
+    -Navbar
+    -Main component
+    -Footer
+
+The following routes, defined in App, will render in the main component
+
+* `/` 
+    -LandingPage
+    ** `/restaurants` 
+        -RestaurantIndex
+* `/login`
+    -SessionForm
+* `/signup`
+    -SessionForm
+
+* `/restaurants/:restaurantId`
+    -Restaurant Profile
+    ** `/restaurants/:restaurantId/reviews`
+    -reviews index component
+
+* `/my/profile`
+    -User's profile landing page
+    ** `/my/profile/reviews` (index of current user's reviews with edit/delete buttons)
+    -index of current user's reviews with edit and delete buttons
+    ** `/my/profile/reservations` 
+    -index of current user's reservations with delete button)
