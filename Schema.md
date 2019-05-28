@@ -88,6 +88,6 @@
 | ---               | ---           | ---                               |
 | `id`              | integer       | not null, primary key             |
 |`restaurant_id`	| integer	    | not null, foreign key, indexed    |
-| `cuisine_id`      | interger      | not null                          |
+| `cuisine_id`      | integer      | not null                          |
 
 * joins table for `restaurants` and `cuisines`
