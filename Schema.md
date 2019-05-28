@@ -19,7 +19,6 @@
 | column            | data type     | constraint                        |
 | ---               | ---           | ---                               |
 | `id` 	            | integer	    | not null, primary key             |
-| `cuisine_id`      | interger      | not null                          |
 | `name`	        | string	    | not null                          |
 | `address`	        | string	    | not null                          |
 | `city`	        | string	    | not null, indexed                 |
@@ -69,9 +68,9 @@
 ### favorites
 | column            | data type     | constraint                        |
 | ---               | ---           | ---                               |
-|id	                | integer	    | not null, primary key             |
-|user_id	        | integer	    | not null, foreign key, indexed    |
-|restaurant_id	    | integer	    | not null, foreign key, indexed    |
+|`id`	                | integer	    | not null, primary key         |
+|`user_id`	        | integer	    | not null, foreign key, indexed    |
+|`restaurant_id`	    | integer	    | not null, foreign key, indexed|
 
 * index on `user_id`, presence: true; references `users`
 * index on `restaurant_id` presence: true; references `restaurants`
@@ -83,3 +82,12 @@
 | `cuisine`         | string        | not null, indexed                 |
 
 * index on `cuisine`, unique: true
+
+### restaurant_cuisines
+| column            | data type     | constraint                        |
+| ---               | ---           | ---                               |
+| `id`              | integer       | not null, primary key             |
+|`restaurant_id`	| integer	    | not null, foreign key, indexed    |
+| `cuisine_id`      | interger      | not null                          |
+
+* joins table for `restaurants` and `cuisines`
