@@ -23,14 +23,12 @@
 
 ### `reservations` 
 
-* `GET /api/reservations` - shows reservations available to users (nested route)
-* `POST /api/reservations` - creates reservations by user
-* `DELETE` /api/reservations/:id`  - deletes reservation 
+* `GET /api/restaurants/:id/reservations` - shows reservations available to users 
+* `POST /api/restaurants/:id/reservations` - creates reservations by user
+* `DELETE` /api/restaurants/:id/reservations/:id`  - deletes reservation 
 
 ### `reviews`
 
-* `GET /api/reviews` - shows reviews written by users (nested route)
-* `POST /api/reviews` - creates review by user
-* `DELETE /api/reviews/:id` - deletes review
-
-
+* `GET /api/restaurants/:id/reviews` - shows reviews written by users 
+* `POST /api/restaurants/:id/reviews` - creates review by user
+* `DELETE /api/restaurants/:id/reviews/:id` - deletes review
