@@ -12,21 +12,29 @@ The following routes, defined in App, will render in the main component
 
 * `/` 
     -LandingPage
-    * `/restaurants` 
+    ** `/restaurants` 
         -RestaurantIndex
-* `/login`
-    -SessionForm
-* `/signup`
-    -SessionForm
+        -ReservationSearch
+    * `/login`
+        -SessionForm
+    * `/signup`
+        -SessionForm
+
+* `/restaurants/`
+    -CondensedReservationSearch
+    -RestaurantsIndex
+        -RestaurantReservationSelection
 
 * `/restaurants/:restaurantId`
     -Restaurant Profile
-    * `/restaurants/:restaurantId/reviews`
-    -reviews index component
+    -RestaurantReviewIndex
+    -AddReviewForm
+    -RestaurantMap
+    -SmallReservationForm
 
 * `/my/profile`
     -User's profile landing page
-    * `/my/profile/reviews` (index of current user's reviews with edit/delete buttons)
+    ** `/my/profile/reviews` (index of current user's reviews with edit/delete buttons)
     -index of current user's reviews with edit and delete buttons
-    * `/my/profile/reservations` 
+    ** `/my/profile/reservations` 
     -index of current user's reservations with delete button)
