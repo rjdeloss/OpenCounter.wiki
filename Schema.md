@@ -1,4 +1,4 @@
-# OpenCounter Schema
+# OpenCounter Schema [Diagram](https://dbdiagram.io/d/5cf31ee01f6a891a6a658c05)
 
 ### users
 | column            | data type     | constraint                |
