@@ -23,12 +23,13 @@
 
 ### `reservations` 
 
-* `GET /api/restaurants/:id/reservations` - shows reservations available to users 
-* `POST /api/restaurants/:id/reservations` - creates reservations by user
-* `DELETE` /api/restaurants/:id/reservations/:id`  - deletes reservation 
+* `GET /api/restaurants/:restaurant_id/reservations` - shows reservations available to users 
+* `POST /api/restaurants/:restaurant_id/reservations` - creates reservations by user
+* `DELETE` /api/restaurants/:restaurant_id/reservations/:id`  - deletes reservation 
 
 ### `reviews`
 
-* `GET /api/restaurants/:id/reviews` - shows reviews written by users 
-* `POST /api/restaurants/:id/reviews` - creates review by user
-* `DELETE /api/restaurants/:id/reviews/:id` - deletes review
+* `GET /api/restaurants/:restaurant_id/reviews` - shows all reviews for the restaurant
+* `GET /api/restaurants/:restaurant_id/reviews` - shows reviews written by users 
+* `POST /api/restaurants/:restaurant_id/reviews` - creates review by user
+* `DELETE /api/restaurants/:restaurant_id/reviews/:id` - deletes review
